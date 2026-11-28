@@ -4,7 +4,6 @@ const loadUsers = async () => {
     const response = await fetch("https://jsonplaceholder.typicode.com/users");
 
     const users = await response.json();
-
     users.map((user) => {
       const row = document.createElement("tr");
       if (user.address.city === "Gwenborough") {
@@ -18,7 +17,6 @@ const loadUsers = async () => {
           <td>${user.address.geo.lat + "   " + user.address.geo.lng}</td>
         `;
       }
-
       table.appendChild(row);
     });
   } catch (error) {}
